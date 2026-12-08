@@ -1,0 +1,21 @@
+name: madrid-traffic
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - openjdk=17
+  - pyspark=3.5
+  - pandas
+  - numpy
+  - pyarrow
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - plotly
+  - streamlit>=1.50
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - pip
+  - pip:
+      - osmnx   # opsional: hanya untuk waktu tempuh OSM (USE_OSMNX = True)
